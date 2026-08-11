@@ -1,0 +1,152 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+}
+header {
+  height: 70px;
+}
+nav {
+  display: flex;
+  justify-content: space-evenly;
+  background-color: #fee6e3;
+  align-items: center;
+  height: 100%;
+  padding: 0 10px;
+}
+a {
+  text-decoration: none;
+}
+h1,
+p {
+  text-align: center;
+  margin-bottom: 10px;
+}
+.navlink {
+  color: #111;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+}
+.navlink:hover {
+  border: 2px solid #111;
+  padding: 10px;
+}
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex-grow: 1;
+}
+.home {
+  display: flex;
+  justify-content: space-evenly;
+  padding: 20px;
+}
+.home a {
+  color: #111;
+  font-weight: 600;
+  background-color: #ffdeda;
+  padding: 10px 25px;
+  border-radius: 8px;
+  border: 2px solid #111;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 400px;
+  gap: 10px;
+  width: 100%;
+  max-width: 500px;
+  border-radius: 20px;
+  padding: 0 20px;
+  margin: 0 auto;
+  /* background-color: blue; */
+  box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+}
+.counter {
+  display: flex;
+  justify-content: space-between;
+}
+.btn-group {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+/* CSS */
+button {
+  align-items: center;
+  background-color: #fee6e3;
+  border: 2px solid #111;
+  border-radius: 8px;
+  box-sizing: border-box;
+  color: #111;
+  cursor: pointer;
+  display: flex;
+  font-family: Inter, sans-serif;
+  font-size: 16px;
+  height: 48px;
+  justify-content: center;
+  line-height: 24px;
+  max-width: 100%;
+  padding: 0 25px;
+  position: relative;
+  text-align: center;
+  text-decoration: none;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+
+button:after {
+  background-color: #111;
+  border-radius: 8px;
+  content: "";
+  display: block;
+  height: 48px;
+  left: 0;
+  width: 100%;
+  position: absolute;
+  top: -2px;
+  transform: translate(8px, 8px);
+  transition: transform 0.2s ease-out;
+  z-index: -1;
+}
+
+button:hover:after {
+  transform: translate(0, 0);
+}
+
+button:active {
+  background-color: #ffdeda;
+  outline: 0;
+}
+
+button:hover {
+  outline: 0;
+}
+#counter-span {
+  font-size: 2rem;
+  font-weight: bold;
+  /* Rend le changement de couleur fluide */
+  transition: color 0.3s ease;
+}
+.danger {
+  color: #bb2124;
+}
+.success {
+  color: #22bb33;
+}
+
+@media (min-width: 768px) {
+  button {
+    padding: 0 40px;
+  }
+}
